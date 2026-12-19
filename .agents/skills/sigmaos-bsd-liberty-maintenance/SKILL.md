@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-liberty-maintenance
-description: Maintain SigmaOS-bsd-liberty (system): SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement
+description: "Maintain SigmaOS-bsd-liberty (system): SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement"
 ---
 
 # SigmaOS-bsd-liberty Maintenance & Parity Skill
