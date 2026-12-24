@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-bsd-liberty"
-description = "SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement"
+description = "BSD Liberty - Freedom-focused BSD with libre software policy enforcement"
 language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"

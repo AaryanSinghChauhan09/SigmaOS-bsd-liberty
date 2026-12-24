@@ -1,6 +1,6 @@
 # SigmaOS-bsd-liberty
 
-- **Description:** SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement
+- **Description:** BSD Liberty - Freedom-focused BSD with libre software policy enforcement
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** inline/unit tests detected

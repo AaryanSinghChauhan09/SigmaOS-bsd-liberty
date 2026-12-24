@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bsd-liberty` code, tests, manifests, 
 |-------|-------|
 | **Name** | `SigmaOS-bsd-liberty` |
 | **Kebab** | `bsd-liberty` |
-| **Description** | SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement |
+| **Description** | BSD Liberty - Freedom-focused BSD with libre software policy enforcement |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

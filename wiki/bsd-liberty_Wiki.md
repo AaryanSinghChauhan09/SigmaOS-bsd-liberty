@@ -1,6 +1,6 @@
 # SigmaOS-bsd-liberty Component Wiki
 
-SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement
+BSD Liberty - Freedom-focused BSD with libre software policy enforcement
 
 ## Component contract
 

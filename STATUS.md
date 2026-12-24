@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement
+- **Description:** BSD Liberty - Freedom-focused BSD with libre software policy enforcement
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bsd-liberty` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
